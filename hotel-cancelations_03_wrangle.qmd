@@ -49,7 +49,7 @@ solution
 
 Your task is to use what you've learned about the dplyr package to transform `hotels` into this table. You will need to:
 
-1. Create a new column named `has_children`, which contains the result of a logical test
+1. Create a new column named `has_children`, which is `TRUE` if the booking's `children` value is greater than 0
 2. Group the data by `has_children`
 3. Summarize the `total_bookings` and `percent_canceled` for each group
 
